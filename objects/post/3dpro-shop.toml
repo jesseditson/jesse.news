@@ -1,5 +1,5 @@
 created_at = 2026-11-25T20:33:00.0
-content = '''
+content = """
 # 3DPro.shop
 
 I'm a bowler, so I make all kinds of weird accessories for bowling. Over the years, I ended up with 2 things I use every week and that often are commented on by the bowlers around me; a neat branded case for my IT thumbs and accessories, and a ball cup that clips onto my bag, which is cheap to produce and durable so I can make lots of custom ones.
@@ -12,10 +12,17 @@ I made a bunch of parts this way, but the real promise for me of 3D printing is 
 
 This week I shipped [payments in archival](https://archival.dev/update/sell-from-your-site), and it seemed like a perfect opportunity to test the archival systems with a commerce site, and to finally fulfill the dream of a web-based model customizer at the same time.
 
-So after work today I glued it all together, and wound up with something pretty slick\!
+So after work today I glued it all together, and wound up with something pretty slick!
 
 Check it out, build something, or hit me up for discount codes for the models (free if you mention this post):
 
-https://3dpro.shop/
-'''
+> [![](https://uploads.archival.dev/343d39d42160d9a423b688fb4bdaa33d0356b513d5adc776ce67e84322e5a1d7/3f7955ac1febea459fc29252f4302a60bfe65ef7a166aface171b7f8d8d1dbf3/3dpro-shop-preview.jpg)](https://3dpro.shop/)
+>
+> **[3DPro.shop](https://3dpro.shop/)**
+>
+> Custom bowling gear, printed to order or as an STL
+>
+> *3DPro.shop*
+
+"""
 media = []
